@@ -58,7 +58,7 @@ Start your wallet now.
 
 ### 5. Start your masternode
 
-Go to your controller (hot) wallet, if its locked unluck it first. Select your masternode and hit the start button.
+Go to your controller (hot) wallet, if its locked unlock it first. Select your masternode and hit the start button.
 Do not stake with your controller wallet because you will mess up the collateral. Leave it locked or put staking=0 in 
 the Talium.conf file of your controller wallet. Your newly activated masternode should show up in the list quickly
 and you will receive your first rewards in a while.
