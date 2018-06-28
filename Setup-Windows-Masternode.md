@@ -43,7 +43,7 @@ Your appdata/romaning folder should open now in explorer. Enter the directory Ta
 If you dont have a Talium.conf file, rightclick and select New > Textdocument. 
 Copy the following lines into your newly created text file and fill in your IP and masternode key from step 2:
 
-    port=999
+    port=9999
     server=1
     listen=1
     logtimestamps=1 
